@@ -1,39 +1,42 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=Hesam%20Peyvandi&fontSize=56&fontColor=ffffff&fontAlignY=38&color=0:0f2027,50:203a43,100:2c5364&animation=fadeIn" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Hey+%F0%9F%91%8B+I'm+Hesam;YOUR+ROLE+HERE;Always+building+something+new" alt="typing intro" />
+  <img width="820" src="terminal.svg" alt="Hesam Peyvandi, full-stack developer. TypeScript, Next.js, React, PostgreSQL, Python." />
 </p>
 
-## 🧑‍💻 About me
-
-<!-- EDIT: replace the CAPITAL text with true facts about you, delete lines you don't need -->
-- 🔭 Working on **YOUR CURRENT PROJECT**
-- 🌱 Learning **WHAT YOU ARE LEARNING**
-- 🎓 **YOUR FIELD** at **YOUR UNIVERSITY**
-- 📫 Reach me: **YOUR EMAIL OR TELEGRAM**
+<p align="center">
+  <b>I build Persian-first products end to end: from the database to the interface.</b>
+</p>
 
 ## 🛠️ Tech stack
 
-<!-- EDIT: keep only what you really know. Icon names: https://skillicons.dev -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,git,linux,docker&perline=10" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,postgres,supabase,vercel,python,flask,sqlite,git,github&perline=6" alt="tech stack" />
 </p>
 
 ## 🚀 Featured projects
 
-<!-- EDIT: put your real repository names instead of REPO_1 and REPO_2 -->
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/HesamPeyvandi/REPO_1">REPO_1</a></h3>
-      <p>One sentence: what it does and who it helps.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/HesamPeyvandi/REPO_2">REPO_2</a></h3>
-      <p>One sentence: what it does and who it helps.</p>
-    </td>
-  </tr>
-</table>
+### ⚽ [HamBazi](https://github.com/HesamPeyvandi/HamBazi) · court booking and player matching
+
+<a href="https://github.com/HesamPeyvandi/HamBazi"><img width="100%" src="https://raw.githubusercontent.com/HesamPeyvandi/HamBazi/HEAD/docs/screenshots/00-hero.jpg" alt="HamBazi on desktop and mobile" /></a>
+
+A Persian-first web app for booking futsal and volleyball courts: split payment between players, teams, open sessions, chat, owner and admin dashboards, installable PWA. *Demo with simulated payments.*
+
+`Next.js` `React` `TypeScript` `PostgreSQL` `Drizzle` `Tailwind`
+
+### 🎻 [Narvan](https://github.com/HesamPeyvandi/Narvan_ensemble) · website for a Persian traditional music ensemble
+
+<a href="https://narvan-ensemble.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/HesamPeyvandi/Narvan_ensemble/HEAD/docs/assets/banner.svg" alt="Narvan ensemble" /></a>
+
+An editorial-style site with a full content admin panel and built-in, cookie-free analytics. **[Live site ↗](https://narvan-ensemble.vercel.app/)**
+
+`Next.js` `TypeScript` `Supabase`
+
+### 🚗 [Khodrobeen](https://github.com/HesamPeyvandi/Khodrobeen) · used-car deal finder
+
+Watches new car listings on Divar, compares each price with an estimated market value, and sends a Telegram alert when a listing is priced below it.
+
+`Python` `Playwright` `aiogram` `Flask` `SQLAlchemy` `APScheduler`
 
 ## 📊 GitHub activity
 
