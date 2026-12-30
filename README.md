@@ -8,6 +8,16 @@
   <b>I build Persian-first products end to end: from the database to the interface.</b>
 </p>
 
+## 🧑‍💻 About me
+
+- 🎓 **Computer Engineering** student at **Semnan University** (7th semester)
+- 💼 Open to **job opportunities** and **freelance projects**
+
+<p align="center">
+  <a href="https://t.me/Hesampyv"><img src="https://img.shields.io/badge/Telegram-@Hesampyv-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:Hesam.peyvandi.83@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
 ## 🛠️ Tech stack
 
 <p align="center">
