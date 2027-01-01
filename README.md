@@ -12,6 +12,7 @@
 
 - 🎓 **Computer Engineering** student at **Semnan University** (7th semester)
 - 💼 Open to **job opportunities** and **freelance projects**
+- - 🔭 Currently working on **Narvan**, a website for a Persian traditional music ensemble
 
 <p align="center">
   <a href="https://t.me/Hesampyv"><img src="https://img.shields.io/badge/Telegram-@Hesampyv-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
